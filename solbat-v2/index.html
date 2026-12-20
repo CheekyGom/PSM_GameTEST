@@ -410,6 +410,7 @@ body.mob #xpStrip #xpWrap{height:11px}body.mob #bt{bottom:14px}
     <div class="how" id="eqHow"></div>
     <div class="eqgrid">
       <section><h3>장비</h3><div class="doll" id="doll"></div><h3 style="margin-top:6px">든 무기 <span class="small">— 칸(◇)에 부품 · 마우스 = 정보</span></h3><div id="bagW"></div></section>
+      <section class="bcS"><div class="suC" id="bagC"></div></section>
       <section><div class="btabs" id="secT"></div><div id="bagN" class="small"></div><div class="bag" id="bagL"></div><div id="rcpL"></div><div class="bag" id="stoL"></div><div id="stoN" class="small"></div></section>
     </div>
     <div style="margin-top:12px;text-align:right"><button id="bagClose">닫기 (I)</button></div>
@@ -3883,6 +3884,94 @@ function start(d){d=d||{};if(d.S)Object.assign(S,d.S);init();syncUI();const resu
  function loop(now){const dt=Math.min(.05,(now-last)/1000);last=now;upPad();cineK+=(cineT()-cineK)*Math.min(1,dt*2.6);s+=(sB*ZM[race&&!race3d()?0:zoomI]*cineK*(S.camMul||1)-s)*Math.min(1,dt*8);update(dt);if(gymG)gymTick(dt);{const s0=s,zk=zpT>0?1+zpM*Math.sin(Math.PI*(1-zpT/.22)):1;s*=zk;try{draw()}finally{s=s0}}prevDraw();hudT-=dt;if(hudT<=0){hudT=.08;hud()}requestAnimationFrame(loop)}
  requestAnimationFrame(loop);if(pl.tutMode==='intro'&&!pl.introDone)toast(rtsOn()?'클릭 = 걷기 · 몹 클릭 = 공격 (좌 · 우 다 됨) · A → 클릭 = 공격 · S = 멈춤 · Space = 마우스 쪽 구르기':'마우스만으로 — 땅 클릭 = 걷기 · 몹 클릭 = 다가가기 · 발밑 원이 노랗게 차면 몹 클릭 = 한 대');else toast(rtsOn()?'클릭 = 걷기 · 몹 클릭 = 공격 (좌 · 우 다 됨) · A → 클릭 = 공격 · S = 멈춤 · Space = 마우스 쪽 구르기':'몹을 클릭해 다가가고, 발밑 행동력 원이 노랗게 차면 다시 클릭해 때리기 · 빨간 칸은 땅을 클릭(누른 채)해 걸어 나오기 · Q W E 스킬 · R 필살')}
 window.__psmTest={get BC(){return BC},bossStart,jangM,JP,jangTotems,titleShow,renderTitle,titleGo,titleNew,optOpen,optSet,optClose,get OPT(){return OPT},meTabSet,bagMax,reqOf,bagUpBuy,get meTab(){return meTab},wshopOpen,wshopBuy,renderWShop,runTgl,offerNew,nmTxt,get runOn(){return runOn},npcTalk,npcPick,npcPad,renderNpc,NPCD,needMsgs,npcSpots,padInter,dodgeOk,sleepFade,potUp,flyTo,hitReact,killFx,ughSnd,deathCard,get sparks(){return sparks},get corpses(){return corpses},plogText,plog,cvsBuy,cvsUpBuy,cvsPay,renderCvs,cvsRate,cvsUpCost,nightN,elemOpen,scrapOn,MD,wonFmt,wonTxt,coinDrop,stallUpBuy,stCost,stTill,stCap,stPrice,STU,missionHtml,trkNow,navGridW,navCost,obTarget,obNav,stallPut,stallTake,renderStall,sleepHome,obTxt,obHtml,hintTxt,hint,v2Pick,foOn,menuGate,get hintQ(){return hintQ},get OBJ(){return OBJ},get offer(){return offer},set skHv(v){skHv=v},get skHv(){return skHv},drawSkHv,skIco,w4Fix,swap,wpn:k=>wpn(k),get FO(){return FO},lowHpVig,plHpBar,mobBodyFx,get HITF(){return HITF},get r3H(){return r3H},w3Toggle,get w3On(){return w3On},W3P,W3U,w3Cam,w3K,meCard,race3d,camV,get zoomI(){return zoomI},unP3,r3Toggle,draw3d,nearCamp,respawnNear,get skSel(){return skSel},skPanel,raceStart,get race(){return race},mapPlaces,miniAt,miniInfo,bigHover,bigClick,navSet,navToMap,navOff,navUp,navRoute,interact,interOf,interZone,get navS(){return navS},get BMP(){return BMP},agiItv,agiCrit,inFight,renderBag,renderSk,renderMe,renderShop,ttHtml,get ttK(){return ttK},shopBuy,get shopLog(){return shopLog},get secTab(){return secTab},set secTab(v){secTab=v},get meSel(){return meSel},set meSel(v){meSel=v},equip,skill,herb,drink,swap,introUp,tickTip,get tutK0(){return tutK0},introOn,autoGate,wheelOpen,wheelPick,wheelSel,wheelClose,get wheel(){return wheel},ownW,tip,get tipNow(){return tipNow},get tipQ(){return tipQ},firstTip,menuGate,tInR,actEarly,drawActRing,svc,hitFx,get shk(){return shk},get hitStop(){return hitStop},get fxs(){return fxs},S,atkKey,huntTier,huntList,get race(){return race},raceStart,raceOpen,RACES,plRefV,applyMob,get MOB(){return MOB},get walkers(){return walkers},get wkSay(){return wkSay},walkerAt,mk,heavy,get teles(){return teles},gInR,gPath,cellOf,wRc,mRc,plMv,setMoveTo,gWall,gLos,get clickMk(){return clickMk},get run(){return pl.shift},runGo,cardPick,get cardOpts(){return cardOpts},get grid(){return isGrid()},teleCells,get zoom(){return [zoomI,+s.toFixed(1),+(sB*ZM[zoomI]).toFixed(1)]},get pl(){return pl},get mobs(){return mobs},get stats(){return stats},get MAP(){return MAP},get loot(){return loot},goMap:(a,b)=>goMap(a,b),get time(){return time},setTime:v=>{time=v},P2:(x,y)=>P2(x,y),get gym(){return gymG},get say(){return say},TUT:()=>TUT};
+// ===== v9r I 장비 · 가방 창 = 상점 틀 (가운데 카드) =====
+var bcW=null,bcMulti=false,bcPicks=[],bcConf=null,bcSort='등급';
+(function(){try{const st=document.createElement('style');st.textContent=
+ '#mBag .card.wide{width:min(1220px,97vw)}#mBag .eqgrid{grid-template-columns:410px 290px minmax(0,1fr);gap:12px;align-items:start}'
+ +'@media (max-width:1180px){#mBag .eqgrid{grid-template-columns:410px minmax(0,1fr)}#mBag .eqgrid>.bcS{grid-column:1}}'
+ +'#mBag .actbar{display:none!important}#mBag .bcS .suC{min-height:320px;top:0}'
+ +'#mBag .wmini[data-tt]{cursor:pointer}#mBag .wmini.bcOn{outline:2px solid #b07cff;background:rgba(176,124,255,.1)}'
+ +'.bcBar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}.bcBar .lb{font-size:12px;color:#aaa}.bcBar button{min-height:26px;padding:0 9px;font-size:12px}'
+ +'#bagL .tl.pk::after{content:"✓";position:absolute;right:-4px;top:-6px;background:#4ee08a;color:#111;border-radius:50%;width:16px;height:16px;font-size:11px;font-weight:900;display:flex;align-items:center;justify-content:center}'
+ +'.bcS .role{font-size:12.5px;margin:2px 0 6px}.bcS .sub{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.bcS .sub button{min-height:28px;padding:0 10px;font-size:12px}.bcS .vdL{font-size:13px;margin:6px 0 2px}';
+ document.head.appendChild(st)}catch(e){}})();
+function bcHead(x,big){const W=isWpn(x.k),p=P[x.k];return '<div class="ch">'+(W?wpic(x,big||56):icon(x.k,48))+'<div><b class="n" style="color:'+RC[x.r]+'">'+esc(W?wname(x):p.n)+'</b><div class="small">'+esc(RN[x.r]+' · '+(W?fN(p.form)+' · 칸 '+x.sk.length:isGear(x.k)?SLN[p.slot]:'부품 · '+(p.pk||'')))+(W&&S.dex?' <span class="stars">'+'★'.repeat(x.enh||0)+'☆'.repeat(Math.max(0,ENH.length-(x.enh||0)))+'</span>':'')+'</div></div></div>'}
+function bcRole(x){try{const fm=P[x.k].form;return FROLE&&FROLE[fm]?'<div class="role"><b style="color:'+(FRC[fm]||'#fff')+'">'+esc(FROLE[fm])+'</b></div>':''}catch(e){return ''}}
+function bcMore(x){const inC=!!svc('store');return '<div class="sub">'+(inC?'<button class="ghost" data-put="'+x.id+'">보관함에</button>':'<button class="ghost" data-ship="'+x.id+'" '+(pl.won>=SHIP?'':'disabled')+'>택배 '+wonFmt(SHIP)+'</button>')+'<button class="ghost" data-drop="'+x.id+'">버리기</button></div>'}
+function bcItemCard(x){const W=isWpn(x.k),G=isGear(x.k),p=P[x.k];let h=bcHead(x);
+ if(W){const i=fIdx(x),peer=pl.w[i],open=foOn(i),d=dpsOf(x),need=reqOf(x)||0,ok=!(S.body&&need>strEff());h+=bcRole(x);
+  h+=suRow('초당 피해',d.toFixed(1)+(open&&peer&&peer!==x?suPct(dpsOf(peer),d):''));
+  if(open&&peer)h+=suRow('같은 형 든 것',esc(wname(peer))+' '+dpsOf(peer).toFixed(1));
+  h+='<div class="small" style="margin:4px 0">'+esc(wsum(x))+'</div>';try{h+=cpCmpHtml(suCPw(x))}catch(e){}
+  if(S.body&&need)h+=suRow('근력 조건',need+(need>strEff()?' <span class="no">🔒 지금 '+strEff()+'</span>':' ✓'));
+  const v=vdTxt(x);if(v)h+='<div class="vdL">'+v+'</div>';
+  h+='<div class="btns"><button data-id="'+x.id+'" data-s="'+i+'" '+(ok?'':'disabled')+'>'+(open?fN(p.form)+' 칸과 바꾸기':'끼우기 — '+fN(p.form)+' 형 열림')+'</button>'+(S.dex?enhBtn(x,'data-enhid="'+x.id+'"'):'')+(S.shop?'<button class="ghost" data-bact="sell">팔기 '+wonFmt(SELL[x.r])+'</button>':'')+'</div>';
+  if(S.dex){const why=enhWhy(x);if(why&&(x.enh||0)<ENH.length)h+='<div class="tip">⬆ 강화: '+esc(why)+'</div>'}}
+ else if(G){h+='<div class="tip">'+esc(p.desc||statTxt(x.k,x.r))+'</div><div class="tip" style="margin-top:4px">'+gearCmp(x)+'</div>';try{h+=cpCmpHtml(cpGear(x))}catch(e){}const v=vdTxt(x);if(v)h+='<div class="vdL">'+v+'</div>';
+  h+='<div class="btns"><button data-wear="'+x.id+'">입기</button>'+(S.shop?'<button class="ghost" data-bact="sell">팔기 '+wonFmt(SELL[x.r])+'</button>':'')+'</div>'}
+ else{h+='<div class="tip">'+esc(p.desc||statTxt(x.k,x.r))+'</div>';
+  pl.w.forEach((w,i)=>{if(!w||!foOn(i))return;const tw=withPart(w,x);h+=suRow(fN(P[w.k].form)+'에 끼우면',tw?suPct(dpsOf(w),dpsOf(tw)):'<span class="no">빈 칸 없음</span>')});
+  const v=vdTxt(x);if(v)h+='<div class="vdL">'+v+'</div>';
+  h+='<div class="btns">'+pl.w.map((w,i)=>w&&foOn(i)?'<button data-id="'+x.id+'" data-s="'+i+'" '+(sockAt(w,x)<0?'disabled':'')+'>'+fN(P[w.k].form)+'에 끼우기</button>':'').join('')+(S.shop?'<button class="ghost" data-bact="sell">팔기 '+wonFmt(SELL[x.r])+'</button>':'')+'</div>'}
+ return h+bcMore(x)}
+function bcHeldCard(i){const w=pl.w[i];if(!w)return '';let h=bcHead(w)+bcRole(w);h+=suRow('초당 피해',dpsOf(w).toFixed(1))+suRow('부품',(wParts(w).map(q=>esc(P[q.k].n)).join(' · ')||'없음')+' · 빈 칸 '+w.sk.filter(z=>!z).length);
+ h+='<div class="small" style="margin:4px 0">'+esc(wsum(w))+'</div>';
+ h+='<div class="btns">'+(i===pl.slot?'<span class="ok small" style="align-self:center">지금 듦</span>':'<button data-bact="hold">들기</button>')+(S.dex?enhBtn(w,'data-enhw="'+i+'"'):'')+'</div>';
+ if(S.dex){const why=enhWhy(w);if(why&&(w.enh||0)<ENH.length)h+='<div class="tip">⬆ 강화: '+esc(why)+'</div>'}
+ return h+'<div class="tip" style="margin-top:6px">부품 끼우기 · 빼기 = 왼쪽 든 무기 줄의 ◇ 칸</div>'}
+function bcCard(){if(bcConf){const c=bcConf;return '<div class="ch"><b class="n">정말 팔까요?</b></div><div class="tip">'+esc(c.label)+' — '+c.ids.length+'개 · <b>'+wonFmt(c.tot)+'</b><br><span class="no">희귀 이상 · 강화한 무기 '+c.rare+'개 포함</span></div><div class="btns"><button data-bact="confYes">팔기</button><button class="ghost" data-bact="confNo">취소</button></div>'}
+ if(bcMulti&&secTab==='bag'){const xs=bcPicks.map(id=>pl.bag.find(x=>x.id===id)).filter(Boolean),tot=xs.reduce((a,x)=>a+SELL[x.r],0);return '<div class="ch"><b class="n">☑ 골라 팔기</b></div><div class="tip">가방 칸을 눌러 ✓ 표시 — 다시 누르면 빠짐</div>'+(xs.length?xs.map(x=>suRow('<span style="color:'+RC[x.r]+'">'+esc(isWpn(x.k)?wname(x):P[x.k].n)+'</span>',wonFmt(SELL[x.r]))).join('')+suRow('합계 '+xs.length+'개','<span class="ok">'+wonFmt(tot)+'</span>'):'<div class="tip" style="margin-top:6px">아직 안 고름</div>')+'<div class="btns"><button data-bact="pickSell" '+(xs.length?'':'disabled')+'>고른 '+xs.length+'개 팔기</button><button class="ghost" data-bact="pickAll">이 탭 전부</button><button class="ghost" data-bact="multi">취소</button></div>'}
+ if(secTab==='store')return '<div class="tip"><b>📦 보관함</b><br>무게 안 셈 · 내 집 · 캠프에서만 넣고 뺌.<br>가방이 꽉 찰 때 받은 보상 · 택배로 보낸 물건이 여기로 와요.</div>';
+ if(secTab==='rcp')return '<div class="tip"><b>🧪 무기 조합</b><br>한 무기에 부품 둘(또는 셋)을 같이 끼우면 생기는 효과예요. 모르는 조합 = ???</div>';
+ const x=pl.bag.find(q=>q.id===bagSel);if(x)return bcItemCard(x);
+ if(bcW!=null&&pl.w[bcW]&&foOn(bcW))return bcHeldCard(bcW);
+ return '<div class="tip"><b>🎒 장비 · 가방</b><br>오른쪽 가방 칸이나 왼쪽 든 무기 줄을 누르면 여기 자세히 — 지금 것과 비교 · 전투력 · 바꾸기 · 강화 · 팔기.<br><br>▲ = 지금 것보다 셈 · ▼ = 약함 (팔기 추천) · ✦ = 새 형<br>끌어서 왼쪽 칸에 놓아도 장착돼요.</div>'}
+function bcAsk(ids,label){const xs=ids.map(id=>pl.bag.find(x=>x.id===id)).filter(Boolean);if(!xs.length)return;const tot=xs.reduce((a,x)=>a+SELL[x.r],0),rare=xs.filter(x=>x.r>=2||x.enh>0).length;
+ if(rare){bcConf={ids:xs.map(x=>x.id),tot,label,rare};renderBag();return}bcSell(xs.map(x=>x.id))}
+function bcSell(ids){bcMulti=false;bcPicks=[];bcConf=null;suSellIds(ids)}
+suRec=function(){return pl.bag.filter(x=>(isWpn(x.k)?foOn(fIdx(x)):isGear(x.k))&&!(x.enh>0)&&suMark(x)<0)};
+const BC_SORT={'등급':null,'▲ 좋은 것 먼저':x=>{const g=cmpSign(x);return g===2?5:g===1?4:g===.5?3:g===0?2:g==null?1:0},'▼ 팔 것 먼저':x=>{const g=cmpSign(x);return g===-1?5:g===0?3:g==null?2:g===-2?1:0}};
+function bcAfter(){const L=$('bagL'),C=$('bagC');if(!L||!C)return;
+ ($('bagW').querySelectorAll?$('bagW').querySelectorAll('.wmini[data-tt]'):[]).forEach(r=>{const i=+String(r.dataset.tt).split(':')[1];r.classList.toggle('bcOn',bagSel==null&&bcW===i)});
+ if(secTab==='bag'){const fk=BC_SORT[bcSort];if(fk)L.querySelectorAll('.tgrid').forEach(g=>{const ts=[...g.children].filter(c=>c.dataset&&c.dataset.pick);if(ts.length<2)return;const by=id=>pl.bag.find(q=>q.id===id);ts.sort((a,b)=>{const xa=by(+a.dataset.pick),xb=by(+b.dataset.pick);return (fk(xb)-fk(xa))||(xb.r-xa.r)});ts.forEach(t=>g.appendChild(t))});
+  if(bcMulti)L.querySelectorAll('[data-pick]').forEach(t=>t.classList.toggle('pk',bcPicks.includes(+t.dataset.pick)));
+  const bar='<div class="bcBar"><span class="lb">정렬</span>'+Object.keys(BC_SORT).map(k=>'<button class="'+(k===bcSort?'cur':'ghost')+'" data-bact="sort" data-v="'+k+'">'+k+'</button>').join('')+(S.shop?'<button class="'+(bcMulti?'cur':'ghost')+'" data-bact="multi" style="margin-left:auto">'+(bcMulti?'☑':'☐')+' 여러 개 골라 팔기</button>':'')+'</div>';
+  const hn=L.querySelector('.bcHint');if(hn)hn.insertAdjacentHTML('afterend',bar);else L.insertAdjacentHTML('afterbegin',bar);
+  if(S.shop){const gk=Object.keys(GOODS).filter(k=>((pl.gd||{})[k]||0)>0),gN=gk.reduce((a,k)=>a+pl.gd[k],0),gT=gk.reduce((a,k)=>a+gdSellP(k)*pl.gd[k],0),rec=suRec(),rT=rec.reduce((a,x)=>a+SELL[x.r],0);let ft='<div class="suF">';
+   if(bcMulti){/* 골라 팔기 버튼 = 가운데 카드 */}
+   else{if(rec.length)ft+='<button data-bact="recSell" title="같은 형 든 무기 · 입은 옷보다 약한 것 (강화한 것 빼고)">▼ 추천 전부 팔기 '+rec.length+'개 · '+wonFmt(rT)+'</button>';if(gN&&(bagTab==='팔 것'||bagTab==='전체'))ft+='<button class="ghost" data-bact="gdAll">팔 것 전부 팔기 '+gN+'개 · '+wonFmt(gT)+' (60%)</button>'}
+   const br=L.querySelector('.bcBar');if(br)br.insertAdjacentHTML('afterend',ft+'</div>');else L.insertAdjacentHTML('afterbegin',ft+'</div>')}}
+ C.innerHTML=bcCard()}
+const rbV9r=renderBag;renderBag=function(){rbV9r.apply(this,arguments);try{if($('mBag').classList.contains('open'))bcAfter()}catch(e){console.error('v9r',e)}};
+const ttV9r=ttHtml;ttHtml=function(k){try{if($('mBag').classList.contains('open')&&/^it:/.test(k)){const x=pl.bag.find(q=>q.id===+k.split(':')[1]);if(x){const g=cmpSign(x),m=g===1?' <b class="ok">▲</b>':g===-1?' <b class="no">▼</b>':g===2?' <b class="rc">✦ 새 형</b>':'';return '<b style="color:'+RC[x.r]+'">'+esc(isWpn(x.k)?wname(x):P[x.k].n)+'</b>'+m+'<div class="small" style="opacity:.75">누르면 가운데 카드에 자세히</div>'}}}catch(e){}return ttV9r.apply(this,arguments)};
+(function(){try{
+ $('bagL').addEventListener('click',e=>{const t=e.target;if(!t||!t.closest)return;
+  const a=t.closest('[data-bact]');if(a){e.stopPropagation();bcActL(a.dataset.bact,a);return}
+  const p=t.closest('[data-pick]');if(p&&!t.closest('button')){if(bcMulti){e.stopPropagation();const id=+p.dataset.pick,i=bcPicks.indexOf(id);if(i<0)bcPicks.push(id);else bcPicks.splice(i,1);renderBag();return}bcW=null;bcConf=null}},true);
+ function bcActL(k,a){
+   if(k==='sort'){bcSort=a.dataset.v;renderBag();return}
+   if(k==='multi'){bcMulti=!bcMulti;bcPicks=[];bcConf=null;bagSel=null;renderBag();return}
+   if(k==='pickAll'){const tf=(BTABS.find(q=>q[0]===bagTab)||BTABS[BTABS.length-1])[1];bcPicks=pl.bag.filter(tf).map(q=>q.id);renderBag();return}
+   if(k==='pickSell'){bcAsk(bcPicks.slice(),'고른 것');return}
+   if(k==='recSell'){bcAsk(suRec().map(q=>q.id),'추천 (▼ 약한 것)');return}
+   if(k==='gdAll'){suSellAllGd();return}}
+ window.bcActL=bcActL;
+ $('bagW').addEventListener('click',e=>{const t=e.target;if(!t||!t.closest||t.closest('button,[data-si],.chips'))return;const r=t.closest('.wmini[data-tt]');if(!r)return;bcW=+String(r.dataset.tt).split(':')[1];bagSel=null;bcConf=null;renderBag()});
+ $('bagC').addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset,x=pl.bag.find(q=>q.id===bagSel);
+  if(['multi','pickAll','pickSell'].includes(d.bact)){bcActL(d.bact,b);return}
+  if(d.bact==='confYes'){const c=bcConf;bcConf=null;if(c)bcSell(c.ids);return}
+  if(d.bact==='confNo'){bcConf=null;renderBag();return}
+  if(d.bact==='sell'){if(x)bcAsk([x.id],RN[x.r]+' '+P[x.k].n);return}
+  if(d.bact==='hold'){if(bcW!=null)swap(bcW);renderBag();return}
+  if(d.enhid){enhW(pl.bag.find(q=>q.id===+d.enhid));return}
+  if(d.enhw!==undefined){enhW(pl.w[+d.enhw]);return}
+  if(d.wear){if(x){wear(x);bagSel=null;renderBag()}return}
+  if(d.put){const i=pl.bag.findIndex(q=>q.id===+d.put);if(i>=0){pl.store.push(pl.bag.splice(i,1)[0]);bagSel=null;renderBag()}return}
+  if(d.ship){shipItem(+d.ship);return}
+  if(d.drop){dropItem(+d.drop);bagSel=null;renderBag();return}
+  if(d.id!==undefined){const it=pl.bag.find(q=>q.id===+d.id);if(it){const W=isWpn(it.k);equip(it,+d.s);bagSel=null;if(W)bcW=+d.s;renderBag()}}});
+ const sm1=setM;setM=function(id){if(id==='mBag'&&!$('mBag').classList.contains('open')){bcMulti=false;bcPicks=[];bcConf=null}return sm1.apply(this,arguments)};
+}catch(e){console.error('v9r init',e)}})();
 function start2(d){start(d);try{titleShow()}catch(e){}}
 if(hot&&hot.ready)hot.ready(start2);else start2(hot&&hot.data);
 }
